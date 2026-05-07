@@ -1,0 +1,182 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	color: white;
+	font-family: 'Caladea', serif;
+}
+
+body {
+	display: flex;
+	align-items: start;
+	justify-content: center;
+	background: #1a1a1e;
+	min-height: 100vh;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+table tr td:first-of-type {
+	text-align: right;
+	font-weight: bold;
+}
+
+table tr td:last-of-type {
+	color: gray;
+}
+
+a {
+	text-decoration: none;
+	color: #47b8ea;
+}
+
+ul {
+	padding-left: 20px;
+}
+
+.container {
+	max-width: 1000px;
+	/* min-height: 100vh; */
+	background: #242429;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 25px 20px;
+}
+
+.outer-box {
+	width: 100%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	/* gap: 50px; */
+	border-radius: 5px 5px 0px 0px;
+}
+
+.first-half-box {
+	width: 100%;
+}
+
+.name-role p {
+	color: #47b8ea;
+}
+
+.contact {
+	height: 200px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.second-half-box {
+	width: 100%;
+	padding: 10px;
+	display: flex;
+	flex-direction: column;
+	gap: 30px;
+}
+
+.summary {
+	line-height: 20px;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+/* .skills-box{
+
+} */
+
+.skills {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	line-height: 20px;
+	padding-top: 5px;
+}
+
+.skills p span {
+	font-weight: bold;
+}
+
+/* .exp-box{
+
+} */
+
+/* .exp {
+	padding-top: 5px;
+} */
+
+.org-location,
+.role-date,
+.uni-date,
+.degree-gpa {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.role-date p,
+.degree-gpa p {
+	font-style: italic;
+}
+
+.exp,
+.projects,
+.edu {
+	padding-top: 5px;
+}
+
+.org-location p,
+.projects p,
+.uni-date p {
+	font-weight: bold;
+}
+
+/* .edu-box{
+
+} */
+
+/* Desktop */
+@media screen and (min-width: 700px) {
+	.first-half-box {
+		display: flex;
+		justify-content: space-between;
+	}
+
+	.contact {
+		display: flex;
+		align-items: start;
+		height: 150px;
+	}
+
+	.summary {
+		gap: 0px;
+	}
+
+	.skills {
+		gap: 2px;
+	}
+
+	.mobile {
+		display: none;
+	}
+}
+
+@media screen and (max-width: 700px) {
+	.desktop {
+		display: none;
+	}
+}
+
+@media screen and (min-width: 1000px) {
+	body {
+		padding: 20px 0px;
+	}
+
+	.container {
+		border-radius: 20px;
+	}
+}
